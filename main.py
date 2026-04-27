@@ -20,6 +20,7 @@ def main():
                 return
             pass
         screen.fill("black")
+        player.update(dt)
         player.draw(screen)
         pygame.display.flip()
         clock.tick(60)
